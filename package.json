@@ -1,0 +1,16 @@
+{
+  "name": "marketplace-project",
+  "version": "1.0.0",
+  "description": "Full-Stack Marketplace project roadmap",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo 'Starting project...'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mortop72/marketplace.git"
+  },
+  "keywords": ["marketplace", "fullstack"],
+  "author": "mortop72",
+  "license": "MIT"
+}
